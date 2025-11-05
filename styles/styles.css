@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+
+.header {
+  padding: 24px;
+  background: pink;
+}
+
+h1 {
+  color: green;
+  text-align: center;
+  font-size: 3rem;
+}
