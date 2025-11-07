@@ -21,7 +21,7 @@ while (lives > 0) {
     if (!guess) continue;
 
 
-    while (!/^[A-Z]+$/.test(guess)) {
+    while (!/^[A-Za-z]+$/.test(guess)) {
         alert("Write only English letters!");
         guess = prompt("Guess a letter!").toUpperCase();
     }
